@@ -1052,7 +1052,7 @@ def get_summarized_winners():
             is_paid = int(row.get("is_paid") or 0) == 1
             entry["total_prize"] += prize
             entry["total_count"] += 1
-            label = f"{short_label} (₱{prize})"
+            label = f"{short_label} ₱{prize}"
             entry["wins"].append(label)
             if is_paid:
                 entry["paid_total"] += prize
